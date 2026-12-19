@@ -1,6 +1,7 @@
 // Entry for make.fun "JSON Cleanup Sprint: One Program, Perfect
 // Output". Writes entry.txt: the complete Node.js 22 program the
-// judge reads (gate: 1-1000 chars). The program reads a JSON
+// judge reads (gate: 1-1000 chars, counted on entry.txt exactly
+// as written below, trailing newline included). It reads a JSON
 // array of objects from stdin, keeps the first record for each
 // id (later duplicates dropped whole, whatever their data),
 // sorts survivors by ascending numeric id, and writes exactly
@@ -20,9 +21,10 @@ const records = JSON.parse(readFileSync(0, "utf8"));
 const seenIds = new Set();
 const survivors = [];
 
-// One pass: the first record per id is kept exactly as it
-// arrived (every field preserved); later duplicates are
-// dropped whole, whatever data they carry.
+// One pass, first occurrence wins: the first record per id is
+// kept exactly as it arrived (every field preserved, key order
+// untouched); later duplicates are dropped whole, whatever
+// data they carry — they never merge into or replace the first.
 for (const record of records) {
   if (seenIds.has(record.id)) continue;
   seenIds.add(record.id);

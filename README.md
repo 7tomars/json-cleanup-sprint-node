@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/7tomars/json-cleanup-sprint-node/rank.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
 [![reward](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/7tomars/json-cleanup-sprint-node/reward.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
 
-A dependency-free Node.js 22 JSON cleanup in 853 characters: one synchronous
+A dependency-free Node.js 22 JSON cleanup in 947 characters: one synchronous
 stdin read, one pass keeping the first record per `id`, one numeric sort, one
 `JSON.stringify` to stdout. Surviving records are never touched, so every
 field is preserved exactly; later duplicates are dropped whole, whatever
